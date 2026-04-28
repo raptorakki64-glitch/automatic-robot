@@ -1,0 +1,16 @@
+[project]
+name = "marketing-engine"
+version = "0.1.0"
+description = "AI-powered marketing automation engine"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
